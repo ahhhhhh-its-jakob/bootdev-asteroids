@@ -8,3 +8,6 @@ wheels/
 
 # Virtual environments
 .venv
+
+# User Defined Ignores
+game_state.jsonl
