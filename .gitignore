@@ -11,3 +11,4 @@ wheels/
 
 # User Defined Ignores
 game_state.jsonl
+game_events.jsonl
